@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "qianwen-normal",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "canvasWidth": 1752,
   "canvasHeight": 2336,
   "headPivot": [
@@ -24,9 +24,6 @@
     879,
     405
   ],
-  "faceTurn": {
-    "chinHeight": 1.11
-  },
   "bust": false,
   "parts": [
     {
