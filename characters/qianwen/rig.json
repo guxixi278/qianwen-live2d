@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "qianwen-normal",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "canvasWidth": 1752,
   "canvasHeight": 2336,
   "headPivot": [
@@ -137,11 +137,33 @@
       "opacity": 1
     },
     {
+      "id": "collar_stand",
+      "name": "Stand Collar",
+      "nameZh": "高领立领",
+      "group": "body",
+      "zIndex": 5,
+      "pivot": [
+        883,
+        447
+      ],
+      "meshCols": 12,
+      "meshRows": 6,
+      "src": "parts/collar_stand.png",
+      "bounds": {
+        "x": 766,
+        "y": 437,
+        "w": 242,
+        "h": 186
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
       "id": "nose",
       "name": "Nose",
       "nameZh": "鼻尖",
       "group": "face",
-      "zIndex": 5,
+      "zIndex": 6,
       "pivot": [
         876,
         372
@@ -163,7 +185,7 @@
       "name": "Eye R Sclera",
       "nameZh": "右眼白",
       "group": "face",
-      "zIndex": 6,
+      "zIndex": 7,
       "pivot": [
         839,
         354
@@ -185,7 +207,7 @@
       "name": "Eye L Sclera",
       "nameZh": "左眼白",
       "group": "face",
-      "zIndex": 7,
+      "zIndex": 8,
       "pivot": [
         916,
         347
@@ -207,7 +229,7 @@
       "name": "Eye R Iris",
       "nameZh": "右虹膜",
       "group": "face",
-      "zIndex": 8,
+      "zIndex": 9,
       "pivot": [
         827,
         347
@@ -229,7 +251,7 @@
       "name": "Eye L Iris",
       "nameZh": "左虹膜",
       "group": "face",
-      "zIndex": 9,
+      "zIndex": 10,
       "pivot": [
         930,
         335
@@ -251,7 +273,7 @@
       "name": "Eye R Highlight",
       "nameZh": "右眼高光",
       "group": "face",
-      "zIndex": 10,
+      "zIndex": 11,
       "pivot": [
         825,
         348
@@ -273,7 +295,7 @@
       "name": "Eye L Highlight",
       "nameZh": "左眼高光",
       "group": "face",
-      "zIndex": 11,
+      "zIndex": 12,
       "pivot": [
         933,
         334
@@ -295,7 +317,7 @@
       "name": "Eye R Lashes Lower",
       "nameZh": "右下睫毛",
       "group": "face",
-      "zIndex": 12,
+      "zIndex": 13,
       "pivot": [
         811,
         354
@@ -317,7 +339,7 @@
       "name": "Eye L Lashes Lower",
       "nameZh": "左下睫毛",
       "group": "face",
-      "zIndex": 13,
+      "zIndex": 14,
       "pivot": [
         934,
         351
@@ -339,7 +361,7 @@
       "name": "Eye R Lashes Upper",
       "nameZh": "右上睫毛",
       "group": "face",
-      "zIndex": 14,
+      "zIndex": 15,
       "pivot": [
         816,
         345
@@ -361,7 +383,7 @@
       "name": "Eye L Lashes Upper",
       "nameZh": "左上睫毛",
       "group": "face",
-      "zIndex": 15,
+      "zIndex": 16,
       "pivot": [
         937,
         330
@@ -383,7 +405,7 @@
       "name": "Eye R Closed",
       "nameZh": "右闭眼",
       "group": "face",
-      "zIndex": 16,
+      "zIndex": 17,
       "pivot": [
         818,
         343
@@ -405,7 +427,7 @@
       "name": "Eye L Closed",
       "nameZh": "左闭眼",
       "group": "face",
-      "zIndex": 17,
+      "zIndex": 18,
       "pivot": [
         937,
         331
@@ -427,7 +449,7 @@
       "name": "Mouth Open",
       "nameZh": "张口",
       "group": "face",
-      "zIndex": 18,
+      "zIndex": 19,
       "pivot": [
         879,
         408
@@ -449,7 +471,7 @@
       "name": "Mouth Pout",
       "nameZh": "嘟嘴",
       "group": "face",
-      "zIndex": 19,
+      "zIndex": 20,
       "pivot": [
         879,
         405
@@ -471,7 +493,7 @@
       "name": "Mouth Closed",
       "nameZh": "闭嘴微笑",
       "group": "face",
-      "zIndex": 20,
+      "zIndex": 21,
       "pivot": [
         881,
         405
@@ -493,7 +515,7 @@
       "name": "Brow R",
       "nameZh": "右眉",
       "group": "face",
-      "zIndex": 21,
+      "zIndex": 22,
       "pivot": [
         818,
         301
@@ -515,7 +537,7 @@
       "name": "Brow L",
       "nameZh": "左眉",
       "group": "face",
-      "zIndex": 22,
+      "zIndex": 23,
       "pivot": [
         926,
         288
@@ -533,55 +555,11 @@
       "opacity": 1
     },
     {
-      "id": "earring_R",
-      "name": "Earring R",
-      "nameZh": "右耳坠",
-      "group": "accessory",
-      "zIndex": 23,
-      "pivot": [
-        792,
-        380
-      ],
-      "meshCols": 4,
-      "meshRows": 8,
-      "src": "parts/earring_R.png",
-      "bounds": {
-        "x": 770,
-        "y": 360,
-        "w": 45,
-        "h": 107
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "earring_L",
-      "name": "Earring L",
-      "nameZh": "左耳坠",
-      "group": "accessory",
-      "zIndex": 24,
-      "pivot": [
-        968,
-        380
-      ],
-      "meshCols": 4,
-      "meshRows": 8,
-      "src": "parts/earring_L.png",
-      "bounds": {
-        "x": 946,
-        "y": 360,
-        "w": 45,
-        "h": 108
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
       "id": "hair_bangs",
       "name": "Hair Front",
       "nameZh": "前发侧发与麻花辫",
       "group": "hair",
-      "zIndex": 25,
+      "zIndex": 24,
       "pivot": [
         880,
         200
@@ -599,11 +577,55 @@
       "opacity": 1
     },
     {
+      "id": "earring_R",
+      "name": "Earring R",
+      "nameZh": "右耳坠",
+      "group": "accessory",
+      "zIndex": 25,
+      "pivot": [
+        804,
+        404
+      ],
+      "meshCols": 4,
+      "meshRows": 8,
+      "src": "parts/earring_R.png",
+      "bounds": {
+        "x": 784,
+        "y": 384,
+        "w": 40,
+        "h": 93
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "earring_L",
+      "name": "Earring L",
+      "nameZh": "左耳坠",
+      "group": "accessory",
+      "zIndex": 26,
+      "pivot": [
+        974,
+        383
+      ],
+      "meshCols": 4,
+      "meshRows": 8,
+      "src": "parts/earring_L.png",
+      "bounds": {
+        "x": 951,
+        "y": 363,
+        "w": 46,
+        "h": 99
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
       "id": "beret",
       "name": "Beret",
       "nameZh": "贝雷帽与蝴蝶结",
       "group": "accessory",
-      "zIndex": 26,
+      "zIndex": 27,
       "pivot": [
         790,
         180
